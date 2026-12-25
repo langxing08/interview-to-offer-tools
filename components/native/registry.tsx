@@ -6,6 +6,7 @@ import type { PageContent } from "../../lib/content";
 
 import HomePage from "./HomePage";
 import AiMockInterviewPage from "./AiMockInterviewPage";
+import BehavioralInterviewQuestionsPage from "./BehavioralInterviewQuestionsPage";
 import ContactPage from "./ContactPage";
 import CookiesPage from "./CookiesPage";
 import InterviewQuestionsGeneratorPage from "./InterviewQuestionsGeneratorPage";
@@ -30,6 +31,7 @@ export type NativeRouteProps = {
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/ai-mock-interview/": AiMockInterviewPage,
+  "/behavioral-interview-questions/": BehavioralInterviewQuestionsPage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/interview-questions-generator/": InterviewQuestionsGeneratorPage,
