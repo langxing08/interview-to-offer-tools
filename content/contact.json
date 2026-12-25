@@ -1,0 +1,71 @@
+{
+  "title": "Contact – Interview to Offer Tools",
+  "description": "Reach Interview to Offer Tools by message form: questions about a result, a paid plan, your data, or a suggestion. Say what to include so we can act on it.",
+  "h1": "Contact Interview to Offer Tools",
+  "heroText": "Every tool on this site runs without an account, so there is no sign-in to troubleshoot. If something looks wrong, a message form on this page reaches the owner directly.",
+  "ctas": [
+    {
+      "label": "Write a message",
+      "href": "#message",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "message",
+      "title": "Write to us",
+      "body": "Use the message form below. Messages go to the site's owner, who reads and answers every one. Tell us what you were doing and what you expected, and you will get a useful reply.",
+      "items": [
+        {
+          "title": "A result looks wrong",
+          "body": "Paste the question, your answer or the job description you used, and the result you expected. With those three things the issue can usually be reproduced and fixed."
+        },
+        {
+          "title": "A feature you need",
+          "body": "Describe the interview situation the tool does not cover yet. Requests shape what gets built next, and practical ones get built."
+        },
+        {
+          "title": "A paid plan or billing question",
+          "body": "Include the email address you paid with and roughly when. Questions about Pro, yearly billing, or the Interview Pass go here; see the [pricing page](/pricing/) for plan details."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Say what data concerns you. See the [privacy page](/privacy/) for what the site stores before you write."
+        }
+      ]
+    },
+    {
+      "id": "not-handled",
+      "title": "What we cannot help with",
+      "body": "One person runs this site, and some requests fall outside what it can honestly do:",
+      "items": [
+        {
+          "title": "Doing your interview",
+          "body": "The tools prepare you before the interview. The owner does not join live interviews, coach you in real time, or write answers during a call."
+        },
+        {
+          "title": "Guaranteeing an offer",
+          "body": "No tool on this site promises a job. Practice improves preparation; the hiring decision belongs to the hiring manager, not to us."
+        },
+        {
+          "title": "Third-party accounts",
+          "body": "Questions about a LinkedIn, Google or payment-provider account itself go to that provider. We can only help with what happens on this site."
+        }
+      ]
+    },
+    {
+      "id": "response-time",
+      "title": "When you will hear back",
+      "body": "Most messages get a reply within a few days. Billing questions about a recent payment are answered first, because a wrong charge should not wait."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Interview to Offer Tools",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Interview to Offer Tools"
+    }
+  }
+}

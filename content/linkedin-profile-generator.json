@@ -1,0 +1,135 @@
+{
+  "title": "Free LinkedIn Profile Generator – Headline & Summary | Interview to Offer Tools",
+  "description": "Write your LinkedIn headline and summary in seconds with this free LinkedIn profile generator. Paste your target role, get copy you can paste straight into your profile. No sign-up.",
+  "h1": "Free LinkedIn Profile Generator",
+  "heroText": "This LinkedIn profile generator writes the two parts of your profile recruiters read first: your headline and your summary. Paste your target job title and a few lines about your experience, and it returns copy in the plain language recruiters search for. It runs in your browser and nothing you type leaves your device, so there is no sign-up and no daily limit.",
+  "ctas": [
+    {
+      "label": "Practice the interview next",
+      "href": "/ai-mock-interview/",
+      "primary": true
+    },
+    {
+      "label": "Something looks off? Write us",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-you-get",
+      "title": "What the generator gives you",
+      "body": "A headline is the 220-character line under your name; your summary is the short paragraph under it. The generator drafts both, matched to the role you are aiming at.",
+      "items": [
+        {
+          "title": "A headline recruiters can find",
+          "body": "It leads with the job title you name, then your two or three strongest skills, so the words a recruiter searches for sit at the front of the line. This is the part most people leave empty or fill with a slogan."
+        },
+        {
+          "title": "A summary in first person",
+          "body": "Three short paragraphs: who you are, what you have shipped or handled, and what you want next. Written the way people actually talk about their work, not in buzzwords."
+        },
+        {
+          "title": "Copy you can paste as-is",
+          "body": "The output is final text, not advice about writing. Copy it, paste it into your profile, and edit the details the generator could not know."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Three inputs, one result. You can regenerate as many times as you like — each run is free and stays on your device.",
+      "steps": [
+        {
+          "title": "Paste your target role",
+          "body": "The exact job title from the posting you want, plus the two or three requirements that matter most. That is what the generator tunes the wording to."
+        },
+        {
+          "title": "Add a few lines about yourself",
+          "body": "Your current title, years of experience, and one or two concrete results with numbers if you have them. Specific input produces specific copy; vague input produces generic copy."
+        },
+        {
+          "title": "Get your headline and summary",
+          "body": "The result appears in seconds. Read it, swap any phrase that does not sound like you, and regenerate until it does. Nothing is saved, so keep the version you like."
+        }
+      ]
+    },
+    {
+      "id": "sample",
+      "title": "A headline before and after",
+      "body": "The same person, written twice. The second is what this page generates.",
+      "items": [
+        {
+          "title": "Before",
+          "body": "Marketing Professional | Passionate about storytelling | Open to new opportunities"
+        },
+        {
+          "title": "After",
+          "body": "Demand Generation Manager | B2B SaaS | Built campaigns that sourced $1.2M in pipeline | Hiring in fintech next"
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What it does not do",
+      "body": "The generator writes text. It does not touch your account or the rest of your profile.",
+      "items": [
+        {
+          "title": "It never signs in to LinkedIn",
+          "body": "It cannot post, edit your profile, add connections, or see your existing page. You paste the result into LinkedIn yourself, so nothing here can change your account."
+        },
+        {
+          "title": "It writes two fields, not a whole profile",
+          "body": "Photo, experience entries, skills and recommendations are outside its scope. Pair the headline and summary it writes with specific experience entries and you have the parts recruiters actually read."
+        },
+        {
+          "title": "Quality follows your input",
+          "body": "A result built from two vague lines reads generic. Add real numbers, tools and scope, and regenerate — the draft is only as specific as what you gave it."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "Your headline is done. Now the interview",
+      "body": "A strong profile gets you the call; what you say on it decides the offer. Pull the likely questions with the [interview questions generator](/interview-questions-generator/), build your stories with the [STAR answer generator](/star-answer-generator/) using the star method, then test them in the [free AI mock interview](/ai-mock-interview/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long should a LinkedIn headline be?",
+      "answer": "LinkedIn allows up to 220 characters. Aim for about half of that: job title first, then your two strongest skills or a concrete result. Recruiters search by title and skill words, so spend the space on those, not on slogans."
+    },
+    {
+      "question": "Is it safe to paste my work history here?",
+      "answer": "Yes. The generator runs in your own browser, so what you type never reaches a server and nothing is stored. Close the tab and the draft is gone. Only a paid cloud feedback run sends input anywhere, and that is on the pricing page, not here."
+    },
+    {
+      "question": "Can I generate different versions for different jobs?",
+      "answer": "Yes, and you should. Change the target role line to each job title you are applying for and regenerate. A headline tuned to one posting beats one generic headline for everything."
+    },
+    {
+      "question": "Is a summary different from a resume summary?",
+      "answer": "In tone, yes. A resume summary sits beside bullet points and can be terse. Your LinkedIn summary is read in a feed, so first person and a little voice work better here. Keep both factual and consistent."
+    },
+    {
+      "question": "Who runs this site?",
+      "answer": "An independent site run by its owner, built for job seekers already in an interview process. If a result looks wrong or a feature you need is missing, the message form on the contact page reaches the person who can change it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "LinkedIn Profile Generator by Interview to Offer Tools",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Interview to Offer Tools"
+    }
+  }
+}

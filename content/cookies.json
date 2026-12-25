@@ -1,0 +1,55 @@
+{
+  "title": "Cookie Policy – Interview to Offer Tools",
+  "description": "Which cookies Interview to Offer Tools uses: what keeps the tools working, what analytics and advertising set, and how to control them in your browser.",
+  "h1": "Cookie Policy",
+  "heroText": "This page lists the cookies and similar identifiers this site uses and how to control them. Nothing here is required to run the free tools.",
+  "ctas": [
+    {
+      "label": "Contact us about cookies",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "essential",
+      "title": "Site functionality",
+      "body": "The site itself sets minimal functional storage, for example to remember your place in a tool while you work. It contains no personal profile and clears with your browser session.",
+      "items": [
+        {
+          "title": "What it keeps",
+          "body": "Tool state such as the job description you pasted, so a refresh does not lose your work. It stays on your device."
+        }
+      ]
+    },
+    {
+      "id": "analytics",
+      "title": "Analytics",
+      "body": "Privacy-respecting analytics count page views and tool use in aggregate, so the owner knows which tools to improve. These identifiers do not build advertising profiles."
+    },
+    {
+      "id": "advertising",
+      "title": "Advertising cookies",
+      "body": "Ad partners may set cookies to measure and, where allowed, to limit how often you see the same ad. You can opt out through your browser settings or the partner's own opt-out pages."
+    },
+    {
+      "id": "affiliate",
+      "title": "Affiliate links",
+      "body": "Some links to other services may carry an affiliate identifier. Following one tells the partner the visit came from this site; it does not give this site access to your account there."
+    },
+    {
+      "id": "control",
+      "title": "Controlling cookies",
+      "body": "Your browser controls all of these: you can block or delete cookies in its settings, and blocking them does not stop the free tools from working. Clearing site data removes everything this site has stored."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Interview to Offer Tools"
+    }
+  }
+}

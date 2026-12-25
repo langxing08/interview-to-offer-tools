@@ -1,0 +1,64 @@
+{
+  "title": "Refund Policy – Interview to Offer Tools",
+  "description": "Cancellations and refunds at Interview to Offer Tools: cancel a plan anytime, and how to request a refund for a subscription or the Interview Pass.",
+  "h1": "Refund Policy",
+  "heroText": "Cancelling is always available and stops future charges. If a purchase did not work out, this page explains how to ask for a refund.",
+  "ctas": [
+    {
+      "label": "Request a refund",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancellations",
+      "title": "Cancelling a subscription",
+      "body": "You can cancel Pro or yearly Pro at any time. Cancelling stops the next renewal immediately; your cloud feedback rounds stay usable until the end of the period you already paid for, and nothing is charged again.",
+      "items": [
+        {
+          "title": "How to cancel",
+          "body": "Cancel through the payment provider's own subscription management, or write to us through the contact form with the email you paid with and we will cancel it for you."
+        }
+      ]
+    },
+    {
+      "id": "refund-requests",
+      "title": "Asking for a refund",
+      "body": "Send a message through the contact form within 30 days of the charge. Include the email address you paid with, the date of the charge, and one line on what went wrong.",
+      "steps": [
+        {
+          "title": "1. Write in",
+          "body": "Use the [contact form](/contact/). A billing request needs the payment email and the charge date so it can be matched."
+        },
+        {
+          "title": "2. We review it",
+          "body": "Refund requests are handled by the owner, usually within a few days. Where a charge was made in error or the service failed to deliver what a plan states, it is refunded."
+        },
+        {
+          "title": "3. The refund lands",
+          "body": "Approved refunds go back to the original payment method through the payment provider. Depending on your bank, it can take several business days to appear."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What refunds cover",
+      "body": "A refund is for money that should not have been charged or a plan that did not deliver what its page states. Heavy use of a plan's feedback rounds across its full period is the plan delivered, and it is not refunded after the fact."
+    },
+    {
+      "id": "disputes",
+      "title": "Chargebacks",
+      "body": "Please write before disputing a charge with your bank. A chargeback filed first removes our ability to resolve it directly, and disputed accounts may lose access while the case is open."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Interview to Offer Tools"
+    }
+  }
+}

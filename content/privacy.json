@@ -1,0 +1,64 @@
+{
+  "title": "Privacy Policy – Interview to Offer Tools",
+  "description": "How Interview to Offer Tools handles your data: interview practice runs on your device, cloud feedback sends your input to our server, and this policy explains both.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy explains what Interview to Offer Tools collects, where it is kept, and what never happens to it. Written in plain language, last updated December 2026.",
+  "ctas": [
+    {
+      "label": "Ask a privacy question",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-runs-where",
+      "title": "The two ways tools run",
+      "body": "The free results on this site are made on your own device. That work never leaves your browser and is never uploaded.",
+      "items": [
+        {
+          "title": "Free use stays on your device",
+          "body": "When a tool produces its result without the paid plan, the input and output stay in your browser session. Closing the tab clears them."
+        },
+        {
+          "title": "Cloud feedback sends your input to us",
+          "body": "A paid feedback round sends your question, answer or job description to this site's server, where a stronger cloud model reviews it, and then returns the feedback. Only what you submit for that round is sent, and only for that round."
+        }
+      ]
+    },
+    {
+      "id": "form-data",
+      "title": "Messages you send",
+      "body": "If you write through the [contact page](/contact/), the form keeps your message and any contact details you include so the owner can read and answer it. Messages are kept only as long as needed to handle them."
+    },
+    {
+      "id": "payments",
+      "title": "Payments",
+      "body": "Payments are handled by a payment provider, not on this site's servers. The site receives confirmation that a subscription or pass is active, not your full card details. See the [terms](/terms/) for what each plan includes."
+    },
+    {
+      "id": "advertising",
+      "title": "Advertising and affiliate links",
+      "body": "This site is supported by advertising and, occasionally, affiliate links. Ad partners may set cookies or identifiers; the [cookie page](/cookies/) lists what is used and how to control it. Tools never paywall you behind accepting ads."
+    },
+    {
+      "id": "no-accounts",
+      "title": "No accounts, no selling of data",
+      "body": "You can use every tool here without creating an account, so the site holds no user profiles. The site does not sell personal data."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to this policy",
+      "body": "If the policy changes materially, this page is updated with a new date at the top. Continued use after a change means you accept the updated policy."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Interview to Offer Tools"
+    }
+  }
+}

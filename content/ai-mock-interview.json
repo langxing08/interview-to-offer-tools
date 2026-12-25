@@ -1,0 +1,114 @@
+{
+  "title": "Free AI Mock Interview Online, No Sign-Up | Interview to Offer Tools",
+  "description": "Run a free AI mock interview in your browser: role-tailored questions, answers out loud, structured feedback on each. No account, nothing uploaded, start now.",
+  "h1": "AI Mock Interview",
+  "heroText": "A complete practice round on this page, free and without sign-up. Pick the round you are preparing for, paste the job description, answer each question out loud, and get structured feedback telling you what worked and what to fix. The practice runs on your own device, so your answers never leave your browser.",
+  "ctas": [
+    {
+      "label": "Start my practice round",
+      "href": "/ai-mock-interview/",
+      "primary": true
+    },
+    {
+      "label": "Generate questions from the job post first",
+      "href": "/interview-questions-generator/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "Four steps, one round",
+      "body": "A round takes about fifteen minutes: questions, answers, feedback, and a second pass on the weak ones.",
+      "steps": [
+        {
+          "title": "Set the scene",
+          "body": "Name the role and paste the job description. The question set follows the posting, including the common interview questions that open almost every interview."
+        },
+        {
+          "title": "Answer one at a time",
+          "body": "Each question appears on its own, with a timer that keeps your answer at real interview length. Speak it out loud; reading it silently rehearses the wrong skill."
+        },
+        {
+          "title": "Get the read-back",
+          "body": "Feedback names the structure of your answer, whether the outcome was concrete, and the one detail to add. Written, specific, and on the same screen as your answer."
+        },
+        {
+          "title": "Rerun the weak ones",
+          "body": "Retry the questions whose feedback flagged a gap. Most candidates need two passes before the story lands without notes."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What to expect, honestly",
+      "body": "The free practice round has edges. They are listed here so the tool is never a surprise.",
+      "items": [
+        {
+          "title": "First load takes a moment",
+          "body": "The free round runs on your device, so your browser prepares it on first use. After that, rounds start immediately."
+        },
+        {
+          "title": "Feedback is text, not a voice score",
+          "body": "You get a written structure check on each answer. It does not grade your tone, pace, or accent, which a live coach would."
+        },
+        {
+          "title": "Cloud feedback is the paid extra",
+          "body": "A stronger cloud model gives faster, deeper feedback on the paid plans only. The free round is a complete result on its own; see [pricing](/pricing/) before deciding."
+        },
+        {
+          "title": "It is a sparring partner, not an interviewer",
+          "body": "It asks the questions a role like yours tends to get and reads your structure. It cannot tell you what that specific interviewer cares about."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Before your first round",
+      "body": "The questions people ask before they start a round, answered short. The steps and limits above own the details."
+    },
+    {
+      "id": "start",
+      "title": "Run the round now",
+      "body": "Your interview date does not move. Fifteen minutes here is the cheapest preparation you can do tonight."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How many free rounds can I do?",
+      "answer": "As many as you want. The free round runs on your device, so there is no counter and no daily cap. Paid plans buy cloud feedback rounds, not access to the practice itself."
+    },
+    {
+      "question": "Which rounds does it cover?",
+      "answer": "Behavioral, phone screen, hiring manager, and final round. Question sets lean on the job description you paste, so a support role and a staff engineering role do not get the same list. For a deeper question bank, the [interview questions generator](/interview-questions-generator/) expands a posting into a full set you can rehearse from."
+    },
+    {
+      "question": "Does my practice stay private?",
+      "answer": "Yes. On the free path the whole round runs in your browser and nothing is uploaded. Your practice history is stored on your device, where only you can reach it."
+    },
+    {
+      "question": "How is this different from paid interview tools?",
+      "answer": "Paid products such as Final Round AI charge $25 or more a month and state plainly that live features need an active subscription with no free trial ([Final Round AI pricing](https://www.finalroundai.com/pricing), read 2026-12-25). Here the practice round itself is free on your device; you only pay if you want the stronger cloud feedback."
+    },
+    {
+      "question": "Will it help with salary questions?",
+      "answer": "Mock rounds include compensation questions, so you can rehearse not flinching at the number. For the actual negotiation after an offer, use the [salary negotiation script tool](/salary-negotiation-tool/), which writes lines anchored to your market range."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AI Mock Interview",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Interview to Offer Tools"
+    }
+  }
+}

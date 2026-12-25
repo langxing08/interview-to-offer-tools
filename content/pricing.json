@@ -1,0 +1,157 @@
+{
+  "title": "Pricing – Interview to Offer Tools",
+  "description": "Free practice on your own device, forever. Pro at $12 a month for 120 cloud feedback rounds, or an Interview Pass at $19 once for 30 days. Cancel anytime.",
+  "h1": "Pricing",
+  "heroText": "Every tool on this site is free to use, because the practice runs on your own device and costs nothing to serve. The paid plans sell one thing: cloud feedback from a stronger model, faster and deeper than the on-device read. Buy it when you are a week from a final round, not before.",
+  "ctas": [
+    {
+      "label": "Keep practicing free",
+      "href": "/ai-mock-interview/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Pick the shape that fits your interview window. All prices in USD.",
+      "items": [
+        {
+          "title": "Free — for every practice round",
+          "body": "$0. Every tool, every free practice round, on your own device, no sign-up, no cap. Nothing to cancel."
+        },
+        {
+          "title": "Pro — $12 a month",
+          "body": "120 cloud feedback rounds a month from a stronger cloud model, faster and more detailed than the on-device read. Cancel anytime; the month you paid runs to its end."
+        },
+        {
+          "title": "Pro yearly — $120 a year",
+          "body": "The same 120 cloud feedback rounds a month, at $10 a month equivalent. Save 17% against monthly, billed $120 once a year."
+        },
+        {
+          "title": "Interview Pass — $19 once",
+          "body": "300 cloud feedback rounds over 30 days, then it ends. Built for one interview window, no renewal to remember."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "One table, the differences only.",
+      "table": {
+        "caption": "Plan differences",
+        "columns": [
+          "Free",
+          "Pro",
+          "Interview Pass"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Price",
+              "$0",
+              "$12 a month, or $120 a year"
+            ]
+          },
+          {
+            "cells": [
+              "Cloud feedback rounds",
+              "None — feedback runs on your device",
+              "120 a month"
+            ]
+          },
+          {
+            "cells": [
+              "How long it lasts",
+              "Forever",
+              "While subscribed"
+            ]
+          },
+          {
+            "cells": [
+              "Free practice rounds",
+              "No stated cap",
+              "No stated cap"
+            ]
+          },
+          {
+            "cells": [
+              "Sign-up",
+              "None",
+              "Comes with checkout"
+            ]
+          },
+          {
+            "cells": [
+              "Best for",
+              "Every practice round",
+              "A search that lasts months"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-26"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "The five questions buyers ask about a charge, before or after making it. The table above owns what each plan includes."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What counts as a cloud feedback round?",
+      "answer": "One feedback pass on one answer from the stronger cloud model. Reading the free on-device feedback never counts, because it runs on your device and costs nothing. A full practice round with feedback on every answer uses one round per answer."
+    },
+    {
+      "question": "Can I cancel Pro?",
+      "answer": "Yes, anytime, from your account. The subscription stops at the end of the period you paid for, and you keep your remaining cloud feedback rounds until that date. No cancellation fee."
+    },
+    {
+      "question": "What is your refund policy?",
+      "answer": "Refunds are handled under the site's refund policy, which spells out when a payment can be returned and how to ask: see the [refund policy](/refund/). If a result looks wrong or a charge surprises you, write through the [contact page](/contact/) with what you expected and what you got."
+    },
+    {
+      "question": "What happens when I use up my rounds?",
+      "answer": "The tool tells you plainly that this month's cloud feedback rounds are used. Your free practice rounds keep working as always, or you move up a plan. Nothing fails silently and no fake result is shown."
+    },
+    {
+      "question": "Why charge for cloud feedback at all?",
+      "answer": "Because it is the only part of the site that costs money to run. Competing products put their whole product behind that paywall — Big Interview starts at $39 for a 30-day subscription ([Big Interview pricing](https://biginterview.com/pricing/), read 2026-12-26) — while here the practice itself stays free and you pay only for the stronger read."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Interview to Offer Tools",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web browser",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Pro",
+        "price": "12.00",
+        "priceCurrency": "USD",
+        "category": "monthly subscription"
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro yearly",
+        "price": "120.00",
+        "priceCurrency": "USD",
+        "category": "yearly subscription"
+      },
+      {
+        "@type": "Offer",
+        "name": "Interview Pass",
+        "price": "19.00",
+        "priceCurrency": "USD",
+        "category": "one-time"
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "Interview to Offer Tools"
+    }
+  }
+}

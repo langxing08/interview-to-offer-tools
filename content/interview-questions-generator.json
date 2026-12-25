@@ -1,0 +1,126 @@
+{
+  "title": "Interview Questions Generator – From Any Job Description",
+  "description": "Free interview questions generator: paste a job description and get behavioral, technical and role-specific questions for that exact role. No sign-up.",
+  "h1": "Interview Questions Generator",
+  "heroText": "Paste a job description below and this interview questions generator turns it into a focused question set for that exact role: the behavioral interview questions the interviewer is most likely to ask, the skills questions the description points to, and the scenarios someone in this job would actually face. It is free, runs in your browser, and nothing you paste is uploaded anywhere.",
+  "ctas": [
+    {
+      "label": "Practice with a full mock interview",
+      "href": "/ai-mock-interview/",
+      "primary": false
+    },
+    {
+      "label": "Turn your answers into STAR stories",
+      "href": "/star-answer-generator/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the generator works",
+      "body": "The whole job is one paste. Here is what happens between the job description you give it and the question list you get back.",
+      "steps": [
+        {
+          "title": "Paste the job description",
+          "body": "Copy the posting you are interviewing for, including responsibilities and required skills. The fuller the text, the more specific the questions: a two-line summary produces generic questions, a complete posting produces questions built around that role's own duties."
+        },
+        {
+          "title": "Job description analysis",
+          "body": "The generator reads the posting on your device and sorts its content: the responsibilities, the named skills and tools, the seniority level, and the situations the role describes. That job description analysis is what the questions come from, not a fixed list."
+        },
+        {
+          "title": "Get a grouped question set",
+          "body": "You get questions grouped by type, so you can prepare in passes: behavioral first, then skills, then the scenario questions. Skim the list, mark the ones you could not answer well, and [practice those in a mock interview](/ai-mock-interview/)."
+        }
+      ]
+    },
+    {
+      "id": "question-types",
+      "title": "What kinds of questions it produces",
+      "body": "Four groups cover what most interview loops actually ask. Each question is written for the role in the posting, not pulled from a generic list.",
+      "items": [
+        {
+          "title": "Behavioral interview questions",
+          "body": "Questions about how you handled real situations, phrased around what this job does daily. If the posting says you will manage conflicting priorities, expect a question about exactly that."
+        },
+        {
+          "title": "Skills and knowledge questions",
+          "body": "Direct questions on the skills and tools the description names, weighted toward the ones it repeats or lists as required rather than preferred."
+        },
+        {
+          "title": "Scenario questions",
+          "body": "Situations drawn from the role's responsibilities: how you would approach a first week, a difficult stakeholder, or a failure the posting hints at."
+        },
+        {
+          "title": "Hiring manager questions",
+          "body": "The questions the person who would be your manager tends to ask: why this role, how you work with others, and how you measure your own success."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "Limits to know before you start",
+      "body": "The generator is a preparation tool with clear edges, and knowing them saves you a wasted session.",
+      "items": [
+        {
+          "title": "It reads text, not company minds",
+          "body": "It works from the posting alone. It does not know this company's interview format, the panel, or the questions a particular interviewer favors, so treat the output as a strong estimate of the likely topics."
+        },
+        {
+          "title": "Weak postings give weaker questions",
+          "body": "A vague one-line posting cannot yield specific questions. If the text is thin, add the role's title, seniority and main responsibilities to the paste."
+        },
+        {
+          "title": "Your results stay on your device",
+          "body": "The free result is made in your browser and nothing is uploaded, which also means nothing is saved between visits. Copy the questions you want to keep before you close the tab. Cloud-based per-question feedback with a stronger model is part of the paid Pro plan."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "From questions to answers",
+      "body": "A question list only helps once you have answers: practice them out loud with the free mock interview on this site, write your best stories into STAR answers, and keep the results you list as leverage for [salary talks](/salary-negotiation-tool/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this interview questions generator free to use?",
+      "answer": "Yes. Generating questions is free, needs no account, and has no daily limit. It runs in your browser and the job description you paste never leaves your device. Paid plans on this site buy cloud feedback on your spoken answers, not question generation, so question generation stays free either way. The plans are on the [pricing page](/pricing/)."
+    },
+    {
+      "question": "What should I paste into it?",
+      "answer": "Paste the full job posting: responsibilities, required skills, and any description of the team or the work. More detail means more specific questions. If the posting is short, add the exact job title and the two or three things the role mainly does."
+    },
+    {
+      "question": "How many questions do I get?",
+      "answer": "You get a working set across behavioral, skills, scenario and hiring-manager questions, sized to the posting. A typical posting produces enough questions for several short practice sessions rather than one long cram."
+    },
+    {
+      "question": "How is this different from a mock interview?",
+      "answer": "The generator gives you the questions to prepare; the mock interview asks them to you one at a time so you practice answering out loud. Most people [generate a list first](/interview-questions-generator/), then run a [mock interview](/ai-mock-interview/) on it the same day."
+    },
+    {
+      "question": "I have the questions. What do I do with my answers?",
+      "answer": "For behavioral questions, write each answer as a short story with a clear situation, task, action and result. The STAR answer generator on this site does that structuring for you from a rough note about what happened."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Interview Questions Generator",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any (browser)",
+        "description": "Generates behavioral, skills and scenario interview questions from a pasted job description, free, in the browser.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free question generation, no sign-up"
+        }
+      }
+    ]
+  }
+}

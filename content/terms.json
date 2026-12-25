@@ -1,0 +1,83 @@
+{
+  "title": "Terms of Service – Interview to Offer Tools",
+  "description": "The terms for using Interview to Offer Tools: what the tools do, what paid plans include, cancellations, and the honest limits of interview practice.",
+  "h1": "Terms of Service",
+  "heroText": "By using Interview to Offer Tools you agree to these terms. They cover the free tools, the paid plans, and what the site can and cannot promise.",
+  "ctas": [
+    {
+      "label": "Read the refund policy",
+      "href": "/refund/",
+      "primary": false
+    },
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "What this service is",
+      "body": "Interview to Offer Tools is an independent site run by its owner, offering free browser-based interview tools and paid cloud feedback. The free tools run on your device; paid feedback rounds send your input to our server for review by a stronger cloud model."
+    },
+    {
+      "id": "paid-plans",
+      "title": "Paid plans",
+      "body": "Paid plans add cloud feedback rounds on top of the free tools.",
+      "items": [
+        {
+          "title": "Pro",
+          "body": "$12 a month for 120 cloud feedback rounds a month. Renews monthly until cancelled; cancelling stops the next renewal and your rounds stay usable to the end of the paid period."
+        },
+        {
+          "title": "Pro yearly",
+          "body": "$120 a year for 120 cloud feedback rounds a month. Same allowance as monthly Pro, billed once a year."
+        },
+        {
+          "title": "Interview Pass",
+          "body": "$19 once, lasts 30 days, 300 cloud feedback rounds over those 30 days. It does not renew."
+        }
+      ]
+    },
+    {
+      "id": "acceptable-use",
+      "title": "How you may use the tools",
+      "body": "Practice, prepare, and use the outputs for your own job search.",
+      "items": [
+        {
+          "title": "Your content is yours",
+          "body": "The questions, answers and job descriptions you enter remain yours. We claim no ownership of them."
+        },
+        {
+          "title": "No automated abuse",
+          "body": "Scraping, scripted bulk use, or reselling access is not permitted. The paid allowances are per person."
+        }
+      ]
+    },
+    {
+      "id": "no-guarantee",
+      "title": "No outcome guarantee",
+      "body": "The tools help you practice interview questions, structure answers, and prepare for salary discussions. Generated interview feedback reflects common preparation advice, not any single employer's rubric. They do not guarantee an interview, an offer, or any hiring outcome, and no statement on this site should be read as one."
+    },
+    {
+      "id": "disclaimer",
+      "title": "Service provided as is",
+      "body": "The site is provided as is, without warranties of any kind beyond what law requires. The owner is not liable for indirect losses arising from use of the tools or reliance on generated feedback."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to these terms",
+      "body": "Material changes are posted on this page. Plan prices and allowances only change at your next renewal, never mid-period."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Interview to Offer Tools"
+    }
+  }
+}

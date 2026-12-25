@@ -1,0 +1,126 @@
+{
+  "title": "STAR Method Answer Generator – Structure Your Interview Stories",
+  "description": "Free STAR method answer generator: turn a rough work story into a clear Situation, Task, Action, Result answer. Runs in your browser, no sign-up.",
+  "h1": "STAR Method Answer Generator",
+  "heroText": "Type a rough note about something you did at work, and this STAR method answer generator shapes it into a STAR answer: the situation, your task, the action you took, and the result, in the order interviewers expect to hear it. It is free, runs in your browser, and your note never leaves your device.",
+  "ctas": [
+    {
+      "label": "Get interview questions to answer",
+      "href": "/interview-questions-generator/",
+      "primary": false
+    },
+    {
+      "label": "Practice your STAR answers out loud",
+      "href": "/ai-mock-interview/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the generator works",
+      "body": "You bring the raw material: a few honest lines about something you actually did. The generator does the structuring.",
+      "steps": [
+        {
+          "title": "Write the rough story",
+          "body": "Two or three sentences is enough: what the situation was, what you were responsible for, what you did, and how it ended. Numbers help but are not required; rough timing and rough scale are enough for a first draft."
+        },
+        {
+          "title": "It builds the answer structure",
+          "body": "The generator sorts your note into the four STAR parts and fills each one with plain, specific sentences, cutting filler and keeping your facts intact. The result follows the answer structure behavioral interviewers listen for, so the story lands in about two minutes when spoken."
+        },
+        {
+          "title": "Edit, then own it",
+          "body": "Read the result and replace anything that does not sound like you. A STAR answer works because it is true and specific; a small edit in your own words makes it something you can deliver under pressure without reading."
+        }
+      ]
+    },
+    {
+      "id": "answer-structure",
+      "title": "The four parts of a STAR answer",
+      "body": "STAR is the answer structure interviewers use to score behavioral interview questions. Each part has one job.",
+      "items": [
+        {
+          "title": "Situation",
+          "body": "One or two sentences of context: where you were, what the project or problem was. Long enough to follow, short enough to leave room for the rest."
+        },
+        {
+          "title": "Task",
+          "body": "What you specifically had to achieve. This is where you make clear what was your responsibility, not the team's in general."
+        },
+        {
+          "title": "Action",
+          "body": "The longest part: the steps you took and why. Say what you did, not what a team or a process did around you."
+        },
+        {
+          "title": "Result",
+          "body": "What changed because of your actions, ideally with a number, a date or a name. This is the part interviewers remember, so end on it cleanly."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "Limits to know before you start",
+      "body": "The generator is honest about what it can and cannot do with the story you give it.",
+      "items": [
+        {
+          "title": "It structures, it does not invent",
+          "body": "It works from what you type. If your note has no result, the answer will say so honestly rather than invent a metric; add the real outcome and regenerate. A made-up number is the fastest way to lose a job in the follow-up question."
+        },
+        {
+          "title": "Rough notes give rough drafts",
+          "body": "The quality of the answer tracks the quality of your note. Names, numbers and your own decisions make the difference between a generic draft and an answer only you could give."
+        },
+        {
+          "title": "Free answers, paid feedback",
+          "body": "Generating STAR answers is free on your device with no sign-up. Feedback on how you deliver them, from a stronger cloud model, is what the paid Pro plan sells; the [pricing page](/pricing/) has the details."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "From written answers to spoken ones",
+      "body": "Written STAR answers are the rehearsal script. Run them out loud in the [free mock interview](/ai-mock-interview/), and when the story is about a raise or an offer, take it to the [salary negotiation tool](/salary-negotiation-tool/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the STAR method, in one sentence?",
+      "answer": "A way of answering behavioral interview questions with four parts: the Situation you were in, the Task you owned, the Actions you took, and the Result. Interviewers score against that shape, which is why it pays to rehearse answers in it."
+    },
+    {
+      "question": "Is this STAR method answer generator free?",
+      "answer": "Yes. Generating answers is free, needs no sign-up, and runs entirely in your browser, so the story you type stays on your device. There is no free trial of the paid cloud feedback; that feedback is only on the paid plans."
+    },
+    {
+      "question": "How long should a STAR answer be?",
+      "answer": "About one to two minutes spoken, roughly 150 to 250 words. If it runs longer, the situation or the action steps are carrying detail the interviewer did not ask for. The generator keeps each part to the job it does, which usually lands in that range."
+    },
+    {
+      "question": "Can I use it for every interview question?",
+      "answer": "It fits behavioral and situational questions, where a story is the expected answer. Technical and knowledge questions need a direct answer instead, and the interview questions generator tells you which of its questions are behavioral and which are not."
+    },
+    {
+      "question": "How many STAR answers should I prepare?",
+      "answer": "Six to eight strong stories cover most behavioral rounds: a conflict, a failure, a leadership moment, a deadline, a mistake you fixed, and a result you are proud of. Reuse the same stories across questions by changing which part you emphasize."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "STAR Method Answer Generator",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any (browser)",
+        "description": "Turns a rough work story into a structured STAR interview answer, free, in the browser.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free STAR answer generation, no sign-up"
+        }
+      }
+    ]
+  }
+}

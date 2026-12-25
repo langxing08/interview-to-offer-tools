@@ -1,0 +1,16 @@
+{
+  "name": "Interview to Offer Tools",
+  "short_name": "Interview to Offer Tools",
+  "description": "Free AI mock interview and interview prep tools that run in your browser: practice a full mock interview, generate questions from a job description, build STAR answers, and prep your negotiation. No sign-up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f2f3ef",
+  "theme_color": "#f2f3ef",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

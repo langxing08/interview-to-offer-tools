@@ -1,0 +1,116 @@
+{
+  "title": "Free Salary Negotiation Script Generator – For Your Offer | Interview to Offer Tools",
+  "description": "Turn your offer into a salary negotiation script you can actually say: counteroffer line, reasons, and what to ask for. Free, no sign-up, runs in your browser.",
+  "h1": "Free Salary Negotiation Script Generator",
+  "heroText": "Paste your offer numbers and what you want instead, and this salary negotiation script generator writes the words: an opening line for the call, a counteroffer email, and what to say if they push back. Free, no sign-up, and it runs in your browser so your numbers stay on your device.",
+  "ctas": [
+    {
+      "label": "Build my negotiation script",
+      "href": "/salary-negotiation-tool/",
+      "primary": true
+    },
+    {
+      "label": "See the paid plan",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "You bring three facts about the offer; the script does the phrasing. Regenerate as often as you like — nothing is stored or sent.",
+      "steps": [
+        {
+          "title": "Enter the offer numbers",
+          "body": "Base salary, and any bonus or equity the offer names. Put in real numbers: the script asks for a specific counter, and a vague script gets a vague answer."
+        },
+        {
+          "title": "Say what you want instead",
+          "body": "Your target number or your second-choice ask (signing bonus, extra PTO, an earlier review). One clear ask produces a script you can deliver without notes."
+        },
+        {
+          "title": "Read it out loud",
+          "body": "You get an opening line, a written email you can adapt, and answers to the two replies you will most likely hear. Say the opening out loud twice before the call; reading it once is not the same as saying it."
+        }
+      ]
+    },
+    {
+      "id": "what-it-covers",
+      "title": "What the script covers",
+      "body": "Offer negotiation is a short conversation with a fixed shape. The script prepares each move in it, and you can rehearse the whole conversation out loud in the [free AI mock interview](/ai-mock-interview/).",
+      "items": [
+        {
+          "title": "The opening thanks and anchors",
+          "body": "One or two sentences that accept the offer warmly, then state your counter number and the one-line reason behind it. Delivered once, calmly, then you stop talking and let them respond."
+        },
+        {
+          "title": "The written follow-up",
+          "body": "A short email restating the same ask, so the conversation has a record and the recruiter has something to forward. Same numbers as the call; changing them between call and email is the classic mistake."
+        },
+        {
+          "title": "The two pushbacks",
+          "body": "What to say when they answer with the budget line, and when they answer with silence or a need to check. Neither reply means no; the script gives you a line for each that keeps the door open."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What it does not do",
+      "body": "A script is phrasing, not leverage. Two honest limits sit outside what any generator can write for you.",
+      "items": [
+        {
+          "title": "It does not know your market rate",
+          "body": "It uses the numbers you give it. Research the typical range for your role and location yourself first — from salary surveys, postings that list ranges, or peers — and bring that number here. A counter grounded in a range you can cite is far harder to wave off."
+        },
+        {
+          "title": "It is not legal or financial advice",
+          "body": "Equity, non-competes and offer letters have terms worth reading carefully. The script helps with the conversation; for contract language, a lawyer or an advisor you trust is the right stop."
+        }
+      ]
+    },
+    {
+      "id": "rehearse",
+      "title": "Draft it, then deliver it",
+      "body": "The tool above turns your numbers into the script. Paste them in, get your lines, and walk into the call with the opening already said out loud once."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When should I negotiate — before or after signing?",
+      "answer": "Before. Once you sign, the numbers are fixed for the review cycle. Negotiate after you have the written offer and before you sign it; that is the only moment when the company is actively trying to close you."
+    },
+    {
+      "question": "Should I give a number or a range?",
+      "answer": "One number. A range tells the other side where to land — at its bottom. Name your single target figure with your reason, and let them counter."
+    },
+    {
+      "question": "What if they say the number is final?",
+      "answer": "Ask what is flexible instead: signing bonus, start date, PTO, an earlier salary review. Total package moves more often than base salary does, and the script includes a line for exactly this pivot."
+    },
+    {
+      "question": "Can the free tool be used more than once?",
+      "answer": "Yes. It runs on your device with no account and no counter, so you can draft a script for every offer you hold. The paid plan on this site pays for cloud feedback on interview answers, not for this generator."
+    },
+    {
+      "question": "Is this tool affiliated with any employer or platform?",
+      "answer": "No. Interview to Offer Tools is an independent site run by its owner. Nothing here represents any employer, recruiter or hiring platform. If a script reads wrong for your situation, tell us through the form on the [contact page](/contact/) and say which inputs produced it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Salary Negotiation Script Generator by Interview to Offer Tools",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Interview to Offer Tools"
+    }
+  }
+}

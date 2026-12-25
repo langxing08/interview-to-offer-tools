@@ -1,0 +1,136 @@
+{
+  "title": "Interview to Offer Tools – Free AI Mock Interview Practice",
+  "description": "Practice a full AI mock interview free, no sign-up. Generate questions from your job description, build STAR answers, and negotiate your offer with free tools.",
+  "h1": "Free AI Mock Interview Practice",
+  "heroText": "You have the interview date. Interview to Offer Tools gives you the practice round: a free AI mock interview that runs on your own device, question sets built from the job description you paste in, STAR answers for the behavioral rounds, and a script for the salary negotiation at the end. No account, nothing to install, and your practice stays on your machine.",
+  "ctas": [
+    {
+      "label": "Start a free mock interview",
+      "href": "/ai-mock-interview/",
+      "primary": true
+    },
+    {
+      "label": "Build my STAR answers",
+      "href": "/star-answer-generator/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tools",
+      "title": "Five tools, one window",
+      "body": "Each tool covers one stage between the interview invite and the offer letter. Start with the one your next round needs; they all work without signing up.",
+      "items": [
+        {
+          "title": "AI mock interview",
+          "body": "A full practice round in your browser: questions from your target role, your answers out loud, and structured feedback on each one. [Start a free mock interview](/ai-mock-interview/)."
+        },
+        {
+          "title": "Interview questions from a job description",
+          "body": "Paste the posting, get the question set that role is likely to ask, including the common interview questions almost every interviewer uses. [Generate interview questions](/interview-questions-generator/)."
+        },
+        {
+          "title": "STAR answer builder",
+          "body": "Turn a real experience into a Situation-Task-Action-Result story that fits the question you were asked. [Build your STAR answers](/star-answer-generator/)."
+        },
+        {
+          "title": "LinkedIn profile writer",
+          "body": "A headline and summary written from the role you are targeting, so recruiters find you mid-search. [Write your LinkedIn profile](/linkedin-profile-generator/)."
+        },
+        {
+          "title": "Salary negotiation script",
+          "body": "When the offer lands, get lines for the number you want, anchored to the market range for your role. [Get your salary negotiation script](/salary-negotiation-tool/)."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How a practice round runs",
+      "body": "The free path runs entirely on your device, so it works the moment the page loads and nothing you type is uploaded anywhere.",
+      "steps": [
+        {
+          "title": "Pick your round",
+          "body": "Choose behavioral, technical screen, or final round, and paste the job description so the questions match the role."
+        },
+        {
+          "title": "Answer out loud",
+          "body": "The interviewer asks one question at a time. Answer the way you would in the real room, at real length."
+        },
+        {
+          "title": "Read the feedback",
+          "body": "You get a structure check on each answer: what worked, what is missing, and the concrete detail to add."
+        },
+        {
+          "title": "Answer it again",
+          "body": "Rerun the weak questions until the structure holds without notes. That second pass is where most of the improvement is."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions people ask first",
+      "body": "Short answers to what people ask before their first round. Each section above owns its detail; here are the one-screen versions."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the mock interview really free?",
+      "answer": "Yes. The practice round runs on your own device, with no account, no download, and no limit on how many rounds you do. It is free because it costs nothing to run: nothing leaves your browser. A paid plan exists for a stronger cloud model that gives faster, deeper feedback, but you never need it to finish a full practice round."
+    },
+    {
+      "question": "What does the AI interviewer actually check in my answers?",
+      "answer": "Each answer gets a structure read: whether you answered the question asked, whether your example has a concrete outcome, and where your story loses the listener. It is written feedback you act on in your next pass, not a score. For salary questions, the feedback points you to the [salary negotiation tool](/salary-negotiation-tool/) once the offer is real."
+    },
+    {
+      "question": "Do I need to sign up or give an email?",
+      "answer": "No. Every tool on this site works the first time you open it. You only meet checkout if you choose a paid plan for cloud feedback, and sign-in comes with buying, not before."
+    },
+    {
+      "question": "What happens to what I type?",
+      "answer": "On the free path, your job description, your answers, and your practice history stay on your device; the site's server never sees them. Only if you buy cloud feedback does your input go to the site's server to produce it, and that is stated on the pricing page before you pay."
+    },
+    {
+      "question": "Who runs Interview to Offer Tools?",
+      "answer": "An independent site run by its owner, built for job seekers already in an interview process. It is not affiliated with any hiring platform or the interview tools it compares against, and it does not sell your data because on the free path there is no data to sell."
+    },
+    {
+      "question": "Can it replace practicing with a real person?",
+      "answer": "It replaces the part a friend cannot do well: as many repetitions as you want, at odd hours, with the same structure check every time. A human still catches things a tool does not, like whether your delivery sounds confident. Use both if you can; use this one the night before."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Interview to Offer Tools – Free AI Mock Interview Practice",
+        "description": "Free AI mock interview and interview-to-offer tools that run without sign-up.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Interview to Offer Tools"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the mock interview really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The practice round runs on your own device, with no account, no download, and no limit on how many rounds you do."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to sign up or give an email?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Every tool on this site works the first time you open it."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
