@@ -27,11 +27,11 @@
         },
         {
           "title": "Interview questions from a job description",
-          "body": "Paste the posting, get the question set that role is likely to ask, including the common interview questions almost every interviewer uses. [Generate interview questions](/interview-questions-generator/)."
+          "body": "Paste the posting and get the question set that role is likely to ask — technical, behavioral and role-specific, in the order an interview day runs. [Generate interview questions](/interview-questions-generator/)."
         },
         {
           "title": "STAR answer builder",
-          "body": "Turn a real experience into a Situation-Task-Action-Result story that fits the question you were asked. [Build your STAR answers](/star-answer-generator/)."
+          "body": "Turn a rough note about something you did into a Situation-Task-Action-Result answer, with a short spoken version to rehearse. [Build your STAR answers](/star-answer-generator/)."
         },
         {
           "title": "LinkedIn profile writer",
@@ -50,19 +50,19 @@
       "steps": [
         {
           "title": "Pick your round",
-          "body": "Choose behavioral, technical screen, or final round, and paste the job description so the questions match the role."
+          "body": "Name the role you are chasing and choose the round type — Behavioral, Technical, or Final. The opening questions carry the role's own words, so a support lead and a staff engineer do not get the same list."
         },
         {
           "title": "Answer out loud",
-          "body": "The interviewer asks one question at a time. Answer the way you would in the real room, at real length."
+          "body": "The interviewer asks one question at a time. Answer the way you would in the real room, at real length; the timer keeps you honest."
         },
         {
           "title": "Read the feedback",
-          "body": "You get a structure check on each answer: what worked, what is missing, and the concrete detail to add."
+          "body": "Each answer gets a three-axis read: Structure, Specificity, and Role fit, each scored with a written line on what to fix. It stays on the same screen as your answer."
         },
         {
           "title": "Answer it again",
-          "body": "Rerun the weak questions until the structure holds without notes. That second pass is where most of the improvement is."
+          "body": "Finish the round, start it again, and re-answer the questions your feedback flagged. That second pass is where most of the improvement is."
         }
       ]
     },
@@ -75,19 +75,19 @@
   "faq": [
     {
       "question": "Is the mock interview really free?",
-      "answer": "Yes. The practice round runs on your own device, with no account, no download, and no limit on how many rounds you do. It is free because it costs nothing to run: nothing leaves your browser. A paid plan exists for a stronger cloud model that gives faster, deeper feedback, but you never need it to finish a full practice round."
+      "answer": "Yes. The practice round runs on your own device, with no account, no download, and no limit on how many rounds you do. It is free because it costs nothing to run: nothing leaves your browser. The paid plans buy cloud feedback from a stronger model — the details are on the [pricing page](/pricing/) — but you never need them to finish a full practice round."
     },
     {
       "question": "What does the AI interviewer actually check in my answers?",
-      "answer": "Each answer gets a structure read: whether you answered the question asked, whether your example has a concrete outcome, and where your story loses the listener. It is written feedback you act on in your next pass, not a score. For salary questions, the feedback points you to the [salary negotiation tool](/salary-negotiation-tool/) once the offer is real."
+      "answer": "Each answer gets a three-axis read: whether your story has a clear shape (Structure), whether it carries concrete facts rather than generalities (Specificity), and whether it sounds like the role you named (Role fit). Each axis gets a score from 0 to 100 and a written line on what to fix. For the money conversation after an offer, the [salary negotiation tool](/salary-negotiation-tool/) takes over."
     },
     {
       "question": "Do I need to sign up or give an email?",
-      "answer": "No. Every tool on this site works the first time you open it. You only meet checkout if you choose a paid plan for cloud feedback, and sign-in comes with buying, not before."
+      "answer": "No. Every tool on this site works the first time you open it, and using them never creates an account. If you ever want the paid cloud feedback, that is where an account comes in — the plans are described on the [pricing page](/pricing/)."
     },
     {
       "question": "What happens to what I type?",
-      "answer": "On the free path, your job description, your answers, and your practice history stay on your device; the site's server never sees them. Only if you buy cloud feedback does your input go to the site's server to produce it, and that is stated on the pricing page before you pay."
+      "answer": "On the free path, your job description, your answers, and your results stay on your device; the site's server never sees them, and nothing is saved between visits — copy what you want to keep before you close the tab. If you buy cloud feedback later, your input goes to the site's server to produce it, and that is stated on the pricing page before you pay."
     },
     {
       "question": "Who runs Interview to Offer Tools?",

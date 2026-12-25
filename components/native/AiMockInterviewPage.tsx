@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Cards, Closing, Faq, HeroTool, Points, Section, inline } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { MockInterviewInstrument } from "@/components/native/tools/MockInterviewInstrument";
 
@@ -31,7 +32,8 @@ export default function AiMockInterviewPage({ content, config }: { content: any;
   const primaryCta = ctas.find((cta) => cta.primary) ?? ctas[0];
   const secondaryCta = ctas.find((cta) => cta !== primaryCta);
   const actionsSection = sections.find((section) => section.id === "start");
-  const bodySections = sections.filter((section) => section.id !== "start");
+  const faqSection = sections.find((section) => section.id === "faq");
+  const bodySections = sections.filter((section) => section.id !== "start" && section.id !== "faq");
 
   const nodes: ReactNode[] = bodySections.map((section, index) => {
     const key = section.id ?? `section-${index}`;
@@ -71,7 +73,7 @@ export default function AiMockInterviewPage({ content, config }: { content: any;
 
   return (
     <>
-      <SiteHeader route="/ai-mock-interview/" />
+      <SiteHeader config={siteConfig} currentPath="/ai-mock-interview/" />
       <main id="main">
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <MockInterviewInstrument t={t} />
@@ -79,7 +81,8 @@ export default function AiMockInterviewPage({ content, config }: { content: any;
         <article className="page-doc">
         {nodes}
         {faq.length ? (
-          <Section id="faq" title={content.faqTitle ?? "Questions"}>
+          <Section id="faq" title={faqSection?.title ?? content.faqTitle ?? t.faqSectionTitle}>
+            {faqSection?.body ? <p>{inline(faqSection.body)}</p> : null}
             <Faq
               items={faq.map((entry) => ({
                 question: entry.question,

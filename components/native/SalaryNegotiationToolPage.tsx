@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Cards, Closing, Faq, HeroTool, Points, Section, inline } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { NegotiationScriptInstrument } from "@/components/native/tools/NegotiationScriptInstrument";
 
@@ -32,7 +33,8 @@ export default function SalaryNegotiationToolPage({ content, config }: { content
   const primaryCta = ctas.find((cta) => cta.primary) ?? ctas[0];
   const secondaryCta = ctas.find((cta) => cta !== primaryCta);
 
-  const bodySections = sections.filter((section) => section.id !== "rehearse");
+  const faqSection = sections.find((section) => section.id === "faq");
+  const bodySections = sections.filter((section) => section.id !== "rehearse" && section.id !== "faq");
   const actionsSection = sections.find((section) => section.id === "rehearse");
 
   // The page's own tool is the action's target: a CTA that names this page
@@ -89,14 +91,15 @@ export default function SalaryNegotiationToolPage({ content, config }: { content
 
   return (
     <>
-      <SiteHeader route={SELF_PATH} />
+      <SiteHeader config={siteConfig} currentPath={SELF_PATH} />
       <main id="main">
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <NegotiationScriptInstrument t={t} />
         </HeroTool>
         <article className="page-doc">
         {bodySections.map(renderSection)}
-        <Section key="faq" id="faq" title={t.faqSectionTitle}>
+        <Section key="faq" id="faq" title={faqSection?.title ?? t.faqSectionTitle}>
+          {faqSection?.body ? <p>{inline(faqSection.body)}</p> : null}
           <Faq
             items={faq.map((entry) => ({
               question: entry.question,

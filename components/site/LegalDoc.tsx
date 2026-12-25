@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 
 import { Points, Section, inline } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 
 /**
  * The reading document the legal pages share: one clean column of paper,
@@ -31,7 +32,7 @@ export function LegalDoc({ route, content }: { route: string; content: any }) {
 
   return (
     <>
-      <SiteHeader route={route} />
+      <SiteHeader config={siteConfig} currentPath={route} />
       <main id="main">
         <div className="doc-head ss-container">
           <h1>{content.h1}</h1>

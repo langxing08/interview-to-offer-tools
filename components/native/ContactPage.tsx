@@ -1,6 +1,7 @@
 import { Cards, Points, Section, inline } from "@/components/Layout";
 import { ContactForm } from "@/components/site/ContactForm";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 /**
@@ -25,7 +26,7 @@ export default function ContactPage({ content, config }: { content: any; config:
 
   return (
     <>
-      <SiteHeader route="/contact/" />
+      <SiteHeader config={siteConfig} currentPath="/contact/" />
       <main id="main">
         <div className="doc-head ss-container">
           <h1>{content.h1}</h1>

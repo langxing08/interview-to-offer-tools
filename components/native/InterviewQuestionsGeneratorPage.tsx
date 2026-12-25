@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Cards, Closing, Faq, HeroTool, Points, Section, inline } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { JdQuestionsInstrument } from "@/components/native/tools/ToolInstruments";
 
@@ -31,7 +32,8 @@ export default function InterviewQuestionsGeneratorPage({ content, config }: { c
   const primaryCta = ctas.find((cta) => cta.primary) ?? ctas[0];
   const secondaryCta = ctas.find((cta) => cta !== primaryCta);
   const actionsSection = sections.find((section) => section.id === "start");
-  const bodySections = sections.filter((section) => section.id !== "start");
+  const faqSection = sections.find((section) => section.id === "faq");
+  const bodySections = sections.filter((section) => section.id !== "start" && section.id !== "faq");
 
   const nodes: ReactNode[] = bodySections.map((section, index) => {
     const key = section.id ?? `section-${index}`;
@@ -88,7 +90,7 @@ export default function InterviewQuestionsGeneratorPage({ content, config }: { c
 
   return (
     <>
-      <SiteHeader route="/interview-questions-generator/" />
+      <SiteHeader config={siteConfig} currentPath="/interview-questions-generator/" />
       <main id="main">
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <JdQuestionsInstrument t={t} />
@@ -96,7 +98,8 @@ export default function InterviewQuestionsGeneratorPage({ content, config }: { c
         <article className="page-doc">
         {nodes}
         {faq.length ? (
-          <Section id="faq" title={content.faqTitle ?? "Questions"}>
+          <Section id="faq" title={faqSection?.title ?? content.faqTitle ?? t.faqSectionTitle}>
+            {faqSection?.body ? <p>{inline(faqSection.body)}</p> : null}
             <Faq
               items={faq.map((entry) => ({
                 question: entry.question,

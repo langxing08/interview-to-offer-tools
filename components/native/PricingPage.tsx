@@ -1,5 +1,6 @@
 import { Faq, PlanCard, Plans, Points, Section, inline } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 /**
@@ -56,7 +57,7 @@ export default function PricingPage({ content, config }: { content: any; config:
 
   return (
     <>
-      <SiteHeader route="/pricing/" />
+      <SiteHeader config={siteConfig} currentPath="/pricing/" />
       <main id="main">
         <div className="doc-head ss-container">
           <h1>{content.h1}</h1>

@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Cards, Closing, Faq, HeroTool, Points, Section, inline } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import {
   JdQuestionsInstrument,
@@ -127,7 +128,7 @@ export default function HomePage({ content, config }: { content: any; config: an
 
   return (
     <>
-      <SiteHeader route="/" />
+      <SiteHeader config={siteConfig} currentPath="/" />
       <main id="main">
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <JdQuestionsInstrument t={t} />

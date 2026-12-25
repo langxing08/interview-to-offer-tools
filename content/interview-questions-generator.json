@@ -27,34 +27,30 @@
         },
         {
           "title": "Job description analysis",
-          "body": "The generator reads the posting on your device and sorts its content: the responsibilities, the named skills and tools, the seniority level, and the situations the role describes. That job description analysis is what the questions come from, not a fixed list."
+          "body": "The generator reads the posting on your device and pulls out what the questions hang on: the role title, the named skills and tools, and the working situations the text describes. That job description analysis is what the questions come from, not a fixed list."
         },
         {
           "title": "Get a grouped question set",
-          "body": "You get questions grouped by type, so you can prepare in passes: behavioral first, then skills, then the scenario questions. Skim the list, mark the ones you could not answer well, and [practice those in a mock interview](/ai-mock-interview/)."
+          "body": "You choose 8 or 12 questions, grouped by type with technical first — the way a screen usually runs — then behavioral, then role-specific. Skim the list, mark the ones you could not answer well, and [practice those in a mock interview](/ai-mock-interview/)."
         }
       ]
     },
     {
       "id": "question-types",
       "title": "What kinds of questions it produces",
-      "body": "Four groups cover what most interview loops actually ask. Each question is written for the role in the posting, not pulled from a generic list.",
+      "body": "Three groups cover what most interview loops actually ask, in the order an interview day runs: the technical screen, the behavioral round, then the role's own ground. Each question is written for the role in the posting, not pulled from a generic list.",
       "items": [
         {
-          "title": "Behavioral interview questions",
-          "body": "Questions about how you handled real situations, phrased around what this job does daily. If the posting says you will manage conflicting priorities, expect a question about exactly that."
+          "title": "Technical questions",
+          "body": "Direct questions on the skills and tools the description names — weighted toward the ones it repeats or lists as required. They come from the posting's own words, so a Kubernetes role gets a Kubernetes incident question, not a generic coding puzzle."
         },
         {
-          "title": "Skills and knowledge questions",
-          "body": "Direct questions on the skills and tools the description names, weighted toward the ones it repeats or lists as required rather than preferred."
+          "title": "Behavioral questions",
+          "body": "Questions about how you handled real situations: the staples every interviewer keeps ready, plus ones phrased around what this job does daily. If the posting says you will manage conflicting priorities, expect a question about exactly that."
         },
         {
-          "title": "Scenario questions",
-          "body": "Situations drawn from the role's responsibilities: how you would approach a first week, a difficult stakeholder, or a failure the posting hints at."
-        },
-        {
-          "title": "Hiring manager questions",
-          "body": "The questions the person who would be your manager tends to ask: why this role, how you work with others, and how you measure your own success."
+          "title": "Role-specific questions",
+          "body": "Questions that quote the posting back at you: what a strong first 90 days would look like, which line of the description you would need the most ramp-up on, and why this role, now."
         }
       ]
     },
@@ -94,7 +90,7 @@
     },
     {
       "question": "How many questions do I get?",
-      "answer": "You get a working set across behavioral, skills, scenario and hiring-manager questions, sized to the posting. A typical posting produces enough questions for several short practice sessions rather than one long cram."
+      "answer": "You pick 8 or 12, and the set fills across all three groups so every type is present. The 12-question set is the fuller rehearsal; the 8-question set works the night before."
     },
     {
       "question": "How is this different from a mock interview?",
@@ -113,7 +109,7 @@
         "name": "Interview Questions Generator",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Any (browser)",
-        "description": "Generates behavioral, skills and scenario interview questions from a pasted job description, free, in the browser.",
+        "description": "Generates technical, behavioral and role-specific interview questions from a pasted job description, free, in the browser.",
         "offers": {
           "@type": "Offer",
           "price": "0",

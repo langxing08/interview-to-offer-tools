@@ -4,6 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
 import { track } from "@/lib/shipsite-events";
 import { formatMessage, uiStringsFor } from "@/lib/ui-strings";
+import { OfferCard } from "@/components/Paywall";
+import type { PaywallOffer } from "@/components/Paywall";
 import {
   buildMockRound,
   scoreAnswer,
@@ -22,7 +24,7 @@ export function MockInterviewInstrument({
   upgrade,
 }: {
   t: Strings;
-  upgrade?: { title: string; button: string; terms: string; href: string; product: string; offer?: string };
+  upgrade?: PaywallOffer;
 }) {
   const [phase, setPhase] = useState<"idle" | "working" | "round" | "complete">("idle");
   const [role, setRole] = useState("");
@@ -302,21 +304,12 @@ export function MockInterviewInstrument({
             {t.miRestart}
           </button>
           {upgrade && scored.current >= 3 ? (
-            <div className="paywall-card" data-shipsite-paywall="">
-              <p className="paywall-title">{upgrade.title}</p>
-              <a
-                className="ss-primary paywall-button"
-                href={upgrade.href}
-                data-shipsite-checkout=""
-                data-product={upgrade.product}
-                data-shipsite-cta=""
-                data-shipsite-moment="result"
-                data-shipsite-offer={upgrade.offer ?? upgrade.product}
-              >
-                {upgrade.button}
-              </a>
-              <p className="paywall-terms">{upgrade.terms}</p>
-            </div>
+            <OfferCard
+              moment="result"
+              offer={upgrade}
+              title={t.miUpgradeTitle}
+              bullets={[t.miUpgradeB1, t.miUpgradeB2, t.miUpgradeB3]}
+            />
           ) : null}
         </div>
       ) : null}

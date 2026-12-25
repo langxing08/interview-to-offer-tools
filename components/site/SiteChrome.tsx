@@ -1,19 +1,26 @@
+"use client";
+
 import { Brand, Footer, Header } from "@/components/Layout";
-import { siteConfig } from "@/lib/site-config";
+import { usePathname } from "next/navigation";
+import { normalizeRoutePath, siteConfig } from "@/lib/site-config";
+import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 /**
  * The site's shared chrome. The header keeps the brand left, the nav grouped
  * and the footer carries every page the site publishes. Both render from
  * lib/site-config.json — the same source the Studio edits — so a new page
- * reaches visitors without touching this file.
+ * reaches visitors without touching this file. The header takes its config
+ * as a prop (callers pass siteConfig) and reads the active route from
+ * usePathname, with currentPath as the prerender-time override.
  */
 
-export function SiteHeader({ route = "/" }: { route?: string }) {
-  const config = siteConfig;
+export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
+  const pathname = usePathname();
+  const route = normalizeRoutePath(currentPath ?? pathname ?? "/");
   const t = uiStringsFor(config.language);
   const links = config.nav.map((item) => {
-    const active = item.href === route;
+    const active = normalizeRoutePath(item.href) === route;
     return (
       <a key={item.href} href={item.href} aria-current={active ? "page" : undefined}>
         {item.label}

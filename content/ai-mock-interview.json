@@ -2,7 +2,7 @@
   "title": "Free AI Mock Interview Online, No Sign-Up | Interview to Offer Tools",
   "description": "Run a free AI mock interview in your browser: role-tailored questions, answers out loud, structured feedback on each. No account, nothing uploaded, start now.",
   "h1": "AI Mock Interview",
-  "heroText": "A complete practice round on this page, free and without sign-up. Pick the round you are preparing for, paste the job description, answer each question out loud, and get structured feedback telling you what worked and what to fix. The practice runs on your own device, so your answers never leave your browser.",
+  "heroText": "A complete practice round on this page, free and without sign-up. Pick the round you are preparing for — Behavioral, Technical, or Final — name the role, answer each question out loud, and get structured feedback telling you what worked and what to fix. The practice runs on your own device, so your answers never leave your browser.",
   "ctas": [
     {
       "label": "Start my practice round",
@@ -19,11 +19,11 @@
     {
       "id": "how-it-works",
       "title": "Four steps, one round",
-      "body": "A round takes about fifteen minutes: questions, answers, feedback, and a second pass on the weak ones.",
+      "body": "A round takes about fifteen minutes: six questions, answers out loud, feedback on each, and a second pass on the weak ones.",
       "steps": [
         {
           "title": "Set the scene",
-          "body": "Name the role and paste the job description. The question set follows the posting, including the common interview questions that open almost every interview."
+          "body": "Name the role and pick the round — Behavioral, Technical, or Final. The opening questions are built around the role's own words, and the round questions follow the type you picked."
         },
         {
           "title": "Answer one at a time",
@@ -31,11 +31,11 @@
         },
         {
           "title": "Get the read-back",
-          "body": "Feedback names the structure of your answer, whether the outcome was concrete, and the one detail to add. Written, specific, and on the same screen as your answer."
+          "body": "Feedback scores Structure, Specificity, and Role fit for the answer you just gave, each with a written line on what to fix. Written, specific, and on the same screen as your answer."
         },
         {
           "title": "Rerun the weak ones",
-          "body": "Retry the questions whose feedback flagged a gap. Most candidates need two passes before the story lands without notes."
+          "body": "Finish the round, then start it again and re-answer the questions your feedback flagged with the fix in mind. Most candidates need two passes before the story lands without notes."
         }
       ]
     },
@@ -45,8 +45,8 @@
       "body": "The free practice round has edges. They are listed here so the tool is never a surprise.",
       "items": [
         {
-          "title": "First load takes a moment",
-          "body": "The free round runs on your device, so your browser prepares it on first use. After that, rounds start immediately."
+          "title": "Nothing is saved between visits",
+          "body": "The round runs in your browser and nothing is stored, so there is no practice history to come back to. Copy any feedback you want to keep before you close the tab."
         },
         {
           "title": "Feedback is text, not a voice score",
@@ -80,11 +80,11 @@
     },
     {
       "question": "Which rounds does it cover?",
-      "answer": "Behavioral, phone screen, hiring manager, and final round. Question sets lean on the job description you paste, so a support role and a staff engineering role do not get the same list. For a deeper question bank, the [interview questions generator](/interview-questions-generator/) expands a posting into a full set you can rehearse from."
+      "answer": "Three round types: Behavioral, Technical, and Final. The opening questions carry the role you named, so a support role and a staff engineering role do not get the same list. For a deeper question bank, the [interview questions generator](/interview-questions-generator/) expands a posting into a full set you can rehearse from."
     },
     {
       "question": "Does my practice stay private?",
-      "answer": "Yes. On the free path the whole round runs in your browser and nothing is uploaded. Your practice history is stored on your device, where only you can reach it."
+      "answer": "Yes. The whole round runs in your browser: the questions are built from the role you type, your answers are scored on your device, and nothing is uploaded or stored — close the tab and the session is gone."
     },
     {
       "question": "How is this different from paid interview tools?",
@@ -92,7 +92,7 @@
     },
     {
       "question": "Will it help with salary questions?",
-      "answer": "Mock rounds include compensation questions, so you can rehearse not flinching at the number. For the actual negotiation after an offer, use the [salary negotiation script tool](/salary-negotiation-tool/), which writes lines anchored to your market range."
+      "answer": "The Final round closes with the offer-stage questions — what you would need settled before saying yes — which is where money talk starts. For the negotiation after an actual offer, use the [salary negotiation script tool](/salary-negotiation-tool/), which writes lines anchored to your market range."
     }
   ],
   "schema": {
