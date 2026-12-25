@@ -1,1 +1,18 @@
-{}
+{
+  "/images/select-chevron.png": {
+    "width": 16,
+    "height": 10,
+    "variants": [
+      {
+        "src": "/images/derived/select-chevron.w16.avif",
+        "width": 16,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/select-chevron.w16.webp",
+        "width": 16,
+        "format": "webp"
+      }
+    ]
+  }
+}

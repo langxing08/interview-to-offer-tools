@@ -1,0 +1,19 @@
+:root{--background:#f2f3ef;--surface:#ffffff;--surface-alt:#e7e9e3;--text:#1c2420;--text-quiet:#4d5751;--accent:#145d3f;--on-accent:#ffffff;--line:#b9beba;--radius:10px;--radius-lg:16px}
+.ss-primary{background:var(--accent);color:var(--on-accent);min-height:48px;border-radius:var(--radius);border:0;padding:0 28px;font:inherit;font-weight:600}
+.ss-primary:hover{background:#0f4c31}
+.ss-primary:active{background:#0b3d27}
+.ss-primary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ss-primary[aria-disabled="true"]{background:#a7c3b4;color:#14382b;cursor:not-allowed}
+.ss-tool .ss-primary{background:var(--surface);color:#14382b}
+.ss-tool .ss-primary[aria-disabled="true"]{background:#a7c3b4;color:#14382b}
+.ss-secondary{background:transparent;border:0;color:var(--accent);text-decoration:underline;text-underline-offset:3px;min-height:44px;font:inherit}
+.ss-secondary:hover{text-decoration-thickness:2px}
+.ss-secondary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ss-field{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);min-height:48px;padding:12px 14px;color:var(--text);font:inherit}
+.ss-field:hover{border-color:#98a29b}
+.ss-field:focus{border:2px solid var(--accent);outline:none}
+.ss-field[aria-invalid="true"]{border-color:#8a3b12}
+select.ss-field{appearance:none;background-image:url(/images/select-chevron.png);background-repeat:no-repeat;background-position:right 14px center}
+input[type=range].ss-range{appearance:none;height:8px;background:var(--surface-alt);border-radius:4px}
+input[type=range].ss-range::-webkit-slider-thumb{appearance:none;width:24px;height:24px;border-radius:50%;background:var(--accent);border:2px solid var(--surface)}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}

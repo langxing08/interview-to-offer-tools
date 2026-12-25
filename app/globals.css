@@ -43,3 +43,628 @@
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
 }
+
+/* ---- Interview to Offer Tools: the site's look ----
+   Cool paper ground, deep-green instrument, serif display type.
+   The recipe (components/native/recipe-styles.ts) owns the base tokens and
+   the control primitives; this file owns type, the rehearsal card and the
+   page components built on the kit. */
+
+:root {
+  --accent-ink: #14382b;
+  --accent-soft: #dde8e1;
+  --accent-line: #9dbbad;
+  --secondary: #16382b;
+  --cream: #f2f3ef;
+  --cream-dim: rgba(242, 243, 239, 0.72);
+  --cream-line: rgba(242, 243, 239, 0.28);
+  --bad-ink: #8a3b12;
+  --ok-ink: #14532d;
+}
+
+body {
+  font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  background: var(--background);
+  color: var(--text);
+}
+
+h1, h2, h3 {
+  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+/* The rehearsal card: the site's one instrument. Deep green, cream text,
+   white fields, cream primary — everything a practice round needs sits on
+   this one object. */
+.rehearsal {
+  background: var(--secondary);
+  color: var(--cream);
+  border-radius: var(--radius-lg);
+  padding: 26px 26px 28px;
+  display: grid;
+  gap: 18px;
+}
+.rehearsal .ss-field {
+  border-color: var(--cream-line);
+}
+.rehearsal .ss-field:hover {
+  border-color: var(--cream-dim);
+}
+.rehearsal .ss-field:focus {
+  border-color: var(--cream);
+}
+.rehearsal .ss-field::placeholder {
+  color: #6b7d74;
+}
+.rehearsal .tool-title {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 26px;
+  line-height: 1.2;
+  color: var(--cream);
+  margin: 0;
+}
+.rehearsal .tool-note {
+  font-size: 14px;
+  color: var(--cream-dim);
+  margin: 0;
+}
+.rehearsal .ss-primary {
+  width: 100%;
+}
+
+/* The timer strip: the card's signature. It fills while a question is open
+   so the practice round feels timed like the room. */
+.rehearsal-strip {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--cream-line);
+  overflow: hidden;
+}
+.rehearsal-strip > i {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: var(--cream);
+  border-radius: 3px;
+  transition: width 1s linear;
+}
+.rehearsal-strip[data-paused="true"] > i {
+  background: var(--cream-dim);
+}
+
+/* Feedback bars: the three named scores grow to their values once. */
+.fb-row {
+  display: grid;
+  grid-template-columns: minmax(96px, 130px) 1fr 44px;
+  gap: 10px;
+  align-items: center;
+}
+.fb-name {
+  font-size: 15px;
+  color: var(--cream);
+}
+.fb-bar {
+  position: relative;
+  height: 10px;
+  border-radius: 5px;
+  background: var(--cream-line);
+}
+.fb-bar > i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0%;
+  background: var(--cream);
+  border-radius: 5px;
+  transition: width 0.7s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+.fb-val {
+  font-size: 15px;
+  color: var(--cream);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.fb-note {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--cream-dim);
+  margin: 4px 0 0;
+}
+
+/* Question set groups (jd-questions result). */
+.qgroup + .qgroup {
+  margin-top: 18px;
+}
+.qgroup h3 {
+  font-size: 20px;
+  color: var(--cream);
+  margin: 0 0 8px;
+}
+.qgroup ol {
+  margin: 0;
+  padding-left: 22px;
+  display: grid;
+  gap: 8px;
+}
+.qgroup li {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--cream);
+}
+.qgroup li::marker {
+  color: var(--cream-dim);
+}
+
+/* The "Example" chip and the result headings on the card. */
+.sample-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--cream-line);
+  color: var(--cream);
+  border-radius: 999px;
+  padding: 3px 12px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.result-title {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 22px;
+  color: var(--cream);
+  margin: 0 0 10px;
+}
+.result-lede {
+  font-size: 15px;
+  color: var(--cream-dim);
+  margin: 0 0 14px;
+}
+.q-counter {
+  font-size: 15px;
+  color: var(--cream-dim);
+  font-variant-numeric: tabular-nums;
+}
+.round-chip {
+  display: inline-flex;
+  border: 1px solid var(--cream-line);
+  color: var(--cream);
+  border-radius: 999px;
+  padding: 3px 12px;
+  font-size: 13px;
+}
+
+/* Secondary tools on a page (STAR builder, LinkedIn writer): lighter
+   panels, same controls, one tone step from the ground. */
+.tool-panel {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 26px 26px 28px;
+  display: grid;
+  gap: 16px;
+}
+.tool-panel .tool-title {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 26px;
+  line-height: 1.2;
+  margin: 0;
+  color: var(--accent-ink);
+}
+.tool-panel .result-title {
+  color: var(--accent-ink);
+}
+.tool-panel .result-lede {
+  color: #52645b;
+}
+.tool-panel .qgroup h3 {
+  color: var(--accent-ink);
+}
+.tool-panel .qgroup li {
+  color: var(--text);
+}
+.tool-panel .fb-name,
+.tool-panel .fb-val {
+  color: var(--accent-ink);
+}
+.tool-panel .fb-note {
+  color: #52645b;
+}
+.tool-panel .fb-bar,
+.tool-panel .rehearsal-strip {
+  background: var(--surface-alt);
+}
+.tool-panel .fb-bar > i,
+.tool-panel .rehearsal-strip > i {
+  background: var(--accent);
+}
+.tool-panel .sample-chip {
+  border-color: var(--accent-line);
+  color: var(--accent-ink);
+}
+
+/* Result text blocks that are plain prose (STAR parts, negotiation script). */
+.result-prose {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+.result-prose > div > p {
+  margin: 4px 0 0;
+  font-size: 16px;
+  line-height: 1.55;
+}
+.result-prose dt {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent-ink);
+}
+.rehearsal .result-prose dt {
+  color: var(--cream);
+}
+.result-prose ul {
+  margin: 6px 0 0;
+  padding-left: 22px;
+  display: grid;
+  gap: 6px;
+}
+.result-prose li {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rehearsal-strip > i,
+  .fb-bar > i {
+    transition: none;
+  }
+}
+
+/* Instrument internals shared by every tool card: labels, field rows,
+   actions, notes, errors and the result shell. */
+/* Stacked controls never touch: every instrument form is a grid with a
+   vertical gap (release check: rounded edges must not sit flush). */
+.instrument form {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+.instrument form .instrument-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+/* Kit FAQ rows keep their quiet look through spacing, not hairlines. */
+.ss-faq {
+  border-block-start: 0;
+  gap: 4px;
+}
+.ss-faq-item {
+  border-block-end: 0;
+}
+/* Reading paragraphs keep a measure a desktop reader can hold. */
+.ss-section p {
+  max-inline-size: 78ch;
+}
+.doc-body p {
+  max-inline-size: 78ch;
+}
+/* Page bodies (tool pages, legal docs) keep the same desktop measure. */
+.page-doc p {
+  max-inline-size: 78ch;
+}
+.page-doc li {
+  max-inline-size: 78ch;
+}
+/* The honest-limits list: the same measure, spaced like reading text. */
+.limits-list {
+  margin: 0;
+  padding-inline-start: 20px;
+  display: grid;
+  gap: 12px;
+}
+.limits-list li {
+  max-inline-size: 78ch;
+}
+/* Nested field groups inside an instrument never touch either. */
+.instrument-fields {
+  display: grid;
+  gap: 12px;
+}
+.instrument-fields-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+/* Stacked field inputs fill their track and never force it wider. */
+.instrument-fields > .ss-field {
+  width: 100%;
+  min-width: 0;
+}
+/* Reading lines keep a desktop measure: result leads, hero ledes. */
+.result-lead {
+  max-inline-size: 78ch;
+}
+.ss-hero-intro p {
+  max-inline-size: 62ch;
+}
+.instrument-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--cream-dim);
+  margin: 0 0 6px;
+}
+.instrument-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.instrument-mini {
+  font-size: 14px;
+  color: var(--cream-dim);
+  white-space: nowrap;
+}
+.instrument-select {
+  inline-size: auto;
+  min-inline-size: 112px;
+}
+.instrument-textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+.amount-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+@media (max-width: 560px) {
+  .amount-pair {
+    grid-template-columns: 1fr;
+  }
+}
+.capability-actions {
+  display: grid;
+  gap: 8px;
+}
+.instrument-hint,
+.sample-note,
+.privacy-line {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--cream-dim);
+  margin: 0;
+}
+.instrument-error {
+  border: 1px solid var(--cream-line);
+  border-left: 3px solid #e8a87c;
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  display: grid;
+  gap: 2px;
+  font-size: 15px;
+}
+.instrument-error strong {
+  color: var(--cream);
+  font-weight: 700;
+}
+.instrument-error span {
+  color: var(--cream-dim);
+  font-size: 14px;
+}
+.instrument-result {
+  display: grid;
+  gap: 4px;
+}
+.result-lead {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--cream-dim);
+  margin: 0 0 12px;
+}
+.qlist {
+  margin: 0;
+  padding-left: 22px;
+  display: grid;
+  gap: 8px;
+}
+.qlist li {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--cream);
+}
+.qlist li::marker {
+  color: var(--cream-dim);
+}
+.qgroup h4 {
+  font-size: 20px;
+  color: var(--cream);
+  margin: 0 0 8px;
+}
+.result-note {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--cream-dim);
+  margin: 10px 0 0;
+}
+.script-part h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--cream);
+  margin: 0;
+}
+.script-part p {
+  margin: 4px 0 0;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+/* The light panels: STAR builder, LinkedIn writer and the home duo. */
+.instrument.panel {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 26px 26px 28px;
+  display: grid;
+  gap: 16px;
+}
+.instrument.panel.compact {
+  padding: 20px 20px 22px;
+}
+.instrument.panel .instrument-label,
+.instrument.panel .instrument-mini,
+.instrument.panel .instrument-hint,
+.instrument.panel .sample-note,
+.instrument.panel .privacy-line,
+.instrument.panel .result-lead,
+.instrument.panel .result-note {
+  color: var(--text-quiet);
+}
+.instrument.panel .qlist li {
+  color: var(--text);
+}
+.instrument.panel .qlist li::marker {
+  color: #7a867f;
+}
+.instrument.panel .qgroup h4 {
+  color: var(--accent-ink);
+}
+.instrument.panel .instrument-error {
+  border-color: var(--line);
+  border-left-color: var(--bad-ink);
+}
+.instrument.panel .instrument-error strong {
+  color: var(--bad-ink);
+}
+.instrument.panel .script-part h4 {
+  color: var(--accent-ink);
+}
+.instrument.panel .result-title {
+  color: var(--accent-ink);
+}
+.tool-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 900px) {
+  .tool-duo {
+    grid-template-columns: 1fr;
+  }
+}
+.closing-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Tool cards: the linked and unlinked cards inside the kit's .ss-cards grid. */
+.tool-card {
+  display: block;
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 18px 20px 20px;
+  text-decoration: none;
+  color: inherit;
+}
+.tool-card h3 {
+  font-size: 19px;
+  line-height: 1.3;
+  margin: 0 0 6px;
+}
+.tool-card p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-quiet);
+  margin: 0;
+}
+a.tool-card:hover {
+  outline: 2px solid var(--line);
+  outline-offset: 2px;
+}
+a.tool-card:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+a.tool-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---- Reading pages: document head, actions, comparison table, contact ---- */
+.doc-head {
+  padding-block: clamp(28px, 5vw, 48px) 0;
+}
+.doc-head h1 {
+  font-size: var(--step-3, 1.9rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+.doc-lede {
+  margin: 12px 0 0;
+  color: var(--text-quiet);
+  max-width: 62ch;
+}
+.doc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  padding-block: 8px 56px;
+}
+.doc-table {
+  margin: 0;
+}
+.doc-table table {
+  border-collapse: collapse;
+  inline-size: 100%;
+  font-variant-numeric: tabular-nums;
+}
+.doc-table th,
+.doc-table td {
+  border: 1px solid var(--line);
+  padding: 10px 14px;
+  text-align: left;
+  vertical-align: top;
+}
+.doc-table thead th {
+  background: var(--surface-alt);
+}
+.doc-table tbody th {
+  font-weight: 600;
+}
+.doc-caption {
+  margin: 10px 0 0;
+  color: var(--text-quiet);
+}
+.plan-body {
+  margin: 10px 0 0;
+}
+.contact-panel {
+  padding: 28px;
+  display: grid;
+  gap: 18px;
+}
+.contact-form {
+  display: grid;
+  gap: 16px;
+}
+.contact-form-foot {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+.contact-status {
+  margin: 0;
+  min-height: 1.2em;
+}
+.ss-primary:disabled {
+  opacity: 0.75;
+  cursor: progress;
+}
+@media (max-width: 640px) {
+  .contact-panel {
+    padding: 20px;
+  }
+}
