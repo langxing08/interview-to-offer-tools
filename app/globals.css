@@ -112,7 +112,22 @@ h1, h2, h3 {
   margin: 0;
 }
 .rehearsal .ss-primary {
-  width: 100%;
+  background: var(--cream);
+  color: var(--accent-ink);
+  justify-self: start;
+}
+.rehearsal .ss-primary:hover {
+  background: var(--surface-alt);
+}
+.rehearsal .ss-primary[aria-disabled="true"] {
+  background: #a7c3b4;
+  color: var(--accent-ink);
+}
+/* main is itself a lines grid; a container that hangs straight off it sits on
+   the same content edge as the sections below (the kit's .ss-lines rule). */
+main > .ss-container {
+  inline-size: auto;
+  margin-inline: 0;
 }
 
 /* The timer strip: the card's signature. It fills while a question is open

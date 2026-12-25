@@ -78,11 +78,11 @@ const primary = {
 
   // linkedin-generator tool
   liRoleLabel: "Target role",
-  liRolePlaceholder: "The job you want next — e.g. Data Analyst",
+  liRolePlaceholder: "e.g. Data Analyst",
   liExpLabel: "Experience",
-  liExpPlaceholder: "Years in the field, e.g. 4",
+  liExpPlaceholder: "e.g. 4",
   liSkillsLabel: "Key skills",
-  liSkillsPlaceholder: "Comma-separated — e.g. SQL, dashboards, stakeholder reporting",
+  liSkillsPlaceholder: "e.g. SQL, dashboards, reporting",
   liActionReady: "Write my headline and summary",
   liActionNotReady: "Add your target role first",
   liNotReadyHint: "The headline and summary are written from the role you name.",
@@ -96,11 +96,11 @@ const primary = {
 
   // negotiation-script tool
   negCurrentLabel: "Current offer",
-  negCurrentPlaceholder: "What they offered, e.g. $95,000",
+  negCurrentPlaceholder: "e.g. $95,000",
   negTargetLabel: "Target salary",
-  negTargetPlaceholder: "What you want, e.g. $110,000",
+  negTargetPlaceholder: "e.g. $110,000",
   negLeverageLabel: "Your leverage",
-  negLeveragePlaceholder: "Your strongest card — a competing offer, a signed client, a scarce skill",
+  negLeveragePlaceholder: "e.g. a competing offer",
   negActionReady: "Build the negotiation script",
   negActionNotReady: "Enter both amounts first",
   negNotReadyHint: "The script is built around your two numbers.",
@@ -122,7 +122,7 @@ const primary = {
   liCopied: "Copied",
   liCopySummary: "Copy the summary",
   miRoleLabel: "Target role",
-  miRolePlaceholder: "The role you are interviewing for — e.g. Senior Product Manager",
+  miRolePlaceholder: "e.g. Senior Product Manager",
   miRoundLabel: "Round type",
   miRoundBehavioral: "Behavioral",
   miRoundTechnical: "Technical screen",
