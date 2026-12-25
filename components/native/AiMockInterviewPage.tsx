@@ -78,7 +78,7 @@ export default function AiMockInterviewPage({ content, config }: { content: any;
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <MockInterviewInstrument t={t} />
         </HeroTool>
-        <article className="page-doc">
+        <div className="page-doc">
         {nodes}
         {faq.length ? (
           <Section id="faq" title={faqSection?.title ?? content.faqTitle ?? t.faqSectionTitle}>
@@ -112,7 +112,7 @@ export default function AiMockInterviewPage({ content, config }: { content: any;
             }
           />
         ) : null}
-        </article>
+        </div>
       </main>
       <SiteFooter />
     </>

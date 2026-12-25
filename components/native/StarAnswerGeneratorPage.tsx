@@ -95,7 +95,7 @@ export default function StarAnswerGeneratorPage({ content, config }: { content: 
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <StarGeneratorInstrument t={t} />
         </HeroTool>
-        <article className="page-doc">
+        <div className="page-doc">
         {nodes}
         {faq.length ? (
           <Section id="faq" title={faqSection?.title ?? content.faqTitle ?? t.faqSectionTitle}>
@@ -129,7 +129,7 @@ export default function StarAnswerGeneratorPage({ content, config }: { content: 
             }
           />
         ) : null}
-        </article>
+        </div>
       </main>
       <SiteFooter />
     </>

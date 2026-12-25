@@ -78,7 +78,7 @@ export default function LinkedinProfileGeneratorPage({ content, config }: { cont
         <HeroTool id="tool" title={content.h1} intro={content.heroText}>
           <LinkedinGeneratorInstrument t={t} />
         </HeroTool>
-        <article className="page-doc">
+        <div className="page-doc">
         {nodes}
         {faq.length ? (
           <Section id="faq" title={faqSection?.title ?? content.faqTitle ?? t.faqSectionTitle}>
@@ -112,7 +112,7 @@ export default function LinkedinProfileGeneratorPage({ content, config }: { cont
             }
           />
         ) : null}
-        </article>
+        </div>
       </main>
       <SiteFooter />
     </>

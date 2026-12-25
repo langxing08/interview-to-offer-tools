@@ -12,7 +12,7 @@ import { siteConfig } from "@/lib/site-config";
  * rehearsal card.
  */
 
-type Item = { title?: string; text?: string };
+type Item = { title?: string; text?: string; body?: string };
 type Step = { title?: string; text?: string };
 type SectionShape = {
   id?: string;
@@ -57,7 +57,7 @@ export function LegalDoc({ route, content }: { route: string; content: any }) {
                 <Points
                   items={section.items.map((item, itemIndex) => ({
                     title: item.title,
-                    text: item.text,
+                    text: item.text ?? item.body,
                     key: `item-${itemIndex}`,
                   }))}
                 />
